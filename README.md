@@ -1,5 +1,9 @@
 # BingX VST Donchian Trend Trader
 
+[![CI](https://github.com/miraziz-Developer/forex-ai-analyst/actions/workflows/ci.yml/badge.svg)](https://github.com/miraziz-Developer/forex-ai-analyst/actions/workflows/ci.yml)
+![Python](https://img.shields.io/badge/python-3.13-3776AB?logo=python&logoColor=white)
+![Tests](https://img.shields.io/badge/tests-381-success)
+
 A rule-based crypto trend follower for the BingX **VST (virtual-money demo)** exchange, plus a research lab that decides what is allowed to trade. One `main` branch, one web service:
 
 ```text
